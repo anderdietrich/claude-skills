@@ -1,0 +1,12 @@
+{
+  "name": "minhas-skills",
+  "owner": { "name": "anderdietrich" },
+  "metadata": { "description": "My Claude Code skills." },
+  "plugins": [
+    {
+      "name": "ste100",
+      "source": "./plugins/ste100",
+      "description": "Always answer about 80% in ASD-STE100 style."
+    }
+  ]
+}

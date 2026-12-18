@@ -1,0 +1,9 @@
+{
+  "name": "ste100",
+  "version": "1.0.0",
+  "description": "Always answer about 80% in ASD-STE100 Simplified Technical English style: short sentences, active voice, one idea per sentence, simple words.",
+  "author": { "name": "anderdietrich", "url": "https://github.com/anderdietrich" },
+  "repository": "https://github.com/anderdietrich/claude-skills",
+  "license": "MIT",
+  "keywords": ["writing", "ste100", "simplified-technical-english", "style"]
+}
